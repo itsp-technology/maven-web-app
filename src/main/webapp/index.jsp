@@ -4,7 +4,7 @@
 <h2>deploy sccuss fully app in jenkin </h2>
 
 <a href="https://facebook.com/groups/thejavatemple">Click Here To Website</a>
-<h1>TEST CODE</h1>
+<h1>JENKINS TESTING APP HERE</h1>
 <br/>
 
 </body>
